@@ -1,0 +1,1001 @@
+Customer_ID,Event_Type,Intended_Channel,Delivery_Retry_Score,Delivered_YN,Retry_YN,Customer_Action
+1,Payment Confirmation,Email,2,Y,Y,Ignored
+2,Payment Confirmation,Push Notification,0,N,N,Ignored
+3,Beneficiary Added Alert,WhatsApp,2,Y,Y,Contacted Support
+4,KYC Reminder,Push Notification,2,Y,Y,Clicked Link
+5,Credit Card Bill Reminder,Push Notification,0,Y,N,Clicked Link
+6,Transaction OTP,SMS,0,Y,N,Ignored
+7,Fraud Alert,SMS,0,Y,N,Viewed
+8,KYC Reminder,Email,1,N,Y,Viewed
+9,Credit Card Bill Reminder,SMS,0,Y,N,Clicked Link
+10,Credit Card Bill Reminder,Email,2,Y,Y,Clicked Link
+11,Credit Card Bill Reminder,Email,0,N,N,Clicked Link
+12,Transaction OTP,SMS,2,Y,Y,Reported Spam
+13,Monthly Statement,Push Notification,0,Y,N,Reported Spam
+14,Low Balance Alert,Email,0,Y,N,Viewed
+15,KYC Reminder,Email,0,N,N,Viewed
+16,Login OTP,Email,0,N,N,Ignored
+17,Fraud Alert,Push Notification,1,N,Y,Ignored
+18,Payment Confirmation,Push Notification,2,Y,Y,Clicked Link
+19,Reward Points Update,Push Notification,0,Y,N,Clicked Link
+20,KYC Reminder,SMS,2,Y,Y,Contacted Support
+21,Low Balance Alert,Push Notification,2,Y,Y,Clicked Link
+22,Monthly Statement,WhatsApp,2,Y,Y,Ignored
+23,Transaction OTP,Email,0,Y,N,Viewed
+24,Monthly Statement,SMS,0,Y,N,Ignored
+25,Fraud Alert,Email,1,N,Y,Reported Spam
+26,Payment Confirmation,WhatsApp,2,Y,Y,Clicked Link
+27,Transaction OTP,Push Notification,1,N,Y,Viewed
+28,KYC Reminder,Push Notification,0,N,N,Ignored
+29,Fraud Alert,SMS,0,N,N,Contacted Support
+30,Beneficiary Added Alert,Push Notification,1,N,Y,Viewed
+31,Fraud Alert,Email,1,N,Y,Clicked Link
+32,Beneficiary Added Alert,Email,2,Y,Y,Ignored
+33,Reward Points Update,Email,2,Y,Y,Viewed
+34,Monthly Statement,WhatsApp,0,Y,N,Viewed
+35,Beneficiary Added Alert,SMS,0,N,N,Contacted Support
+36,Monthly Statement,WhatsApp,0,Y,N,Ignored
+37,Reward Points Update,SMS,1,N,Y,Reported Spam
+38,Credit Card Bill Reminder,Push Notification,2,Y,Y,Viewed
+39,Monthly Statement,SMS,0,N,N,Viewed
+40,KYC Reminder,SMS,2,Y,Y,Reported Spam
+41,Login OTP,Push Notification,0,Y,N,Clicked Link
+42,KYC Reminder,Push Notification,1,N,Y,Ignored
+43,Fraud Alert,SMS,1,N,Y,Contacted Support
+44,Fraud Alert,Email,2,Y,Y,Ignored
+45,Login OTP,SMS,0,Y,N,Clicked Link
+46,Payment Confirmation,Push Notification,0,Y,N,Reported Spam
+47,Monthly Statement,Email,1,N,Y,Ignored
+48,Reward Points Update,SMS,0,Y,N,Contacted Support
+49,Low Balance Alert,WhatsApp,0,N,N,Clicked Link
+50,Login OTP,WhatsApp,0,N,N,Reported Spam
+51,KYC Reminder,SMS,0,N,N,Contacted Support
+52,Monthly Statement,Email,0,N,N,Ignored
+53,KYC Reminder,WhatsApp,1,N,Y,Contacted Support
+54,Transaction OTP,SMS,0,N,N,Clicked Link
+55,Login OTP,WhatsApp,1,N,Y,Clicked Link
+56,Login OTP,WhatsApp,0,N,N,Contacted Support
+57,Monthly Statement,Push Notification,0,N,N,Contacted Support
+58,KYC Reminder,Email,2,Y,Y,Reported Spam
+59,Monthly Statement,Email,2,Y,Y,Contacted Support
+60,Transaction OTP,WhatsApp,2,Y,Y,Reported Spam
+61,Reward Points Update,Email,0,N,N,Clicked Link
+62,Beneficiary Added Alert,Email,2,Y,Y,Contacted Support
+63,Payment Confirmation,WhatsApp,0,N,N,Viewed
+64,Monthly Statement,WhatsApp,1,N,Y,Reported Spam
+65,Login OTP,Push Notification,0,N,N,Clicked Link
+66,KYC Reminder,Push Notification,2,Y,Y,Clicked Link
+67,Login OTP,Push Notification,1,N,Y,Reported Spam
+68,Fraud Alert,WhatsApp,1,N,Y,Ignored
+69,Transaction OTP,Email,0,Y,N,Contacted Support
+70,Reward Points Update,WhatsApp,1,N,Y,Clicked Link
+71,Monthly Statement,SMS,1,N,Y,Clicked Link
+72,KYC Reminder,Email,2,Y,Y,Ignored
+73,Reward Points Update,SMS,0,N,N,Reported Spam
+74,Low Balance Alert,Push Notification,0,Y,N,Contacted Support
+75,Payment Confirmation,Push Notification,0,Y,N,Reported Spam
+76,Low Balance Alert,Push Notification,1,N,Y,Viewed
+77,Reward Points Update,SMS,2,Y,Y,Viewed
+78,Reward Points Update,WhatsApp,2,Y,Y,Viewed
+79,Payment Confirmation,SMS,2,Y,Y,Contacted Support
+80,Login OTP,SMS,1,N,Y,Contacted Support
+81,Monthly Statement,Push Notification,1,N,Y,Viewed
+82,Transaction OTP,SMS,0,N,N,Ignored
+83,Payment Confirmation,Push Notification,0,N,N,Reported Spam
+84,Credit Card Bill Reminder,Email,2,Y,Y,Contacted Support
+85,Credit Card Bill Reminder,Push Notification,0,N,N,Contacted Support
+86,Payment Confirmation,Email,0,N,N,Contacted Support
+87,KYC Reminder,Email,0,Y,N,Contacted Support
+88,Beneficiary Added Alert,WhatsApp,1,N,Y,Clicked Link
+89,Payment Confirmation,WhatsApp,0,N,N,Clicked Link
+90,Beneficiary Added Alert,Push Notification,0,N,N,Contacted Support
+91,Beneficiary Added Alert,Push Notification,0,N,N,Ignored
+92,Credit Card Bill Reminder,SMS,1,N,Y,Contacted Support
+93,Login OTP,WhatsApp,1,N,Y,Contacted Support
+94,Beneficiary Added Alert,SMS,2,Y,Y,Clicked Link
+95,Credit Card Bill Reminder,Email,0,N,N,Clicked Link
+96,Low Balance Alert,SMS,0,Y,N,Viewed
+97,Transaction OTP,SMS,2,Y,Y,Contacted Support
+98,Payment Confirmation,WhatsApp,0,N,N,Ignored
+99,Beneficiary Added Alert,SMS,0,N,N,Contacted Support
+100,KYC Reminder,Push Notification,0,N,N,Clicked Link
+101,Payment Confirmation,SMS,2,Y,Y,Contacted Support
+102,Payment Confirmation,WhatsApp,0,Y,N,Contacted Support
+103,Monthly Statement,Push Notification,0,N,N,Ignored
+104,Monthly Statement,WhatsApp,1,N,Y,Clicked Link
+105,Fraud Alert,WhatsApp,0,N,N,Contacted Support
+106,Transaction OTP,Email,0,Y,N,Contacted Support
+107,KYC Reminder,Email,2,Y,Y,Clicked Link
+108,Payment Confirmation,WhatsApp,0,Y,N,Clicked Link
+109,Beneficiary Added Alert,Email,0,Y,N,Reported Spam
+110,Transaction OTP,Email,0,N,N,Ignored
+111,Payment Confirmation,WhatsApp,0,Y,N,Viewed
+112,Login OTP,WhatsApp,0,Y,N,Viewed
+113,Transaction OTP,Push Notification,2,Y,Y,Ignored
+114,Transaction OTP,Email,1,N,Y,Ignored
+115,KYC Reminder,Push Notification,0,N,N,Viewed
+116,Credit Card Bill Reminder,WhatsApp,1,N,Y,Clicked Link
+117,KYC Reminder,SMS,1,N,Y,Contacted Support
+118,Login OTP,WhatsApp,0,N,N,Ignored
+119,KYC Reminder,Email,0,Y,N,Viewed
+120,Low Balance Alert,Email,1,N,Y,Clicked Link
+121,KYC Reminder,Push Notification,1,N,Y,Viewed
+122,Low Balance Alert,WhatsApp,2,Y,Y,Ignored
+123,Low Balance Alert,Push Notification,1,N,Y,Ignored
+124,Low Balance Alert,Push Notification,0,N,N,Reported Spam
+125,Payment Confirmation,Email,0,Y,N,Reported Spam
+126,Beneficiary Added Alert,WhatsApp,0,Y,N,Viewed
+127,Login OTP,Push Notification,1,N,Y,Ignored
+128,Fraud Alert,Email,0,N,N,Reported Spam
+129,Low Balance Alert,Email,2,Y,Y,Ignored
+130,Transaction OTP,WhatsApp,0,N,N,Viewed
+131,Reward Points Update,Email,2,Y,Y,Reported Spam
+132,Transaction OTP,WhatsApp,0,N,N,Contacted Support
+133,KYC Reminder,WhatsApp,0,Y,N,Contacted Support
+134,Monthly Statement,Email,0,Y,N,Clicked Link
+135,KYC Reminder,Push Notification,1,N,Y,Ignored
+136,Transaction OTP,WhatsApp,0,N,N,Ignored
+137,Payment Confirmation,Email,2,Y,Y,Viewed
+138,Credit Card Bill Reminder,Email,1,N,Y,Reported Spam
+139,Fraud Alert,Email,2,Y,Y,Viewed
+140,Fraud Alert,Push Notification,1,N,Y,Clicked Link
+141,Transaction OTP,SMS,1,N,Y,Clicked Link
+142,KYC Reminder,SMS,1,N,Y,Ignored
+143,Login OTP,SMS,0,N,N,Reported Spam
+144,Credit Card Bill Reminder,Email,0,N,N,Clicked Link
+145,Transaction OTP,WhatsApp,2,Y,Y,Reported Spam
+146,Login OTP,SMS,2,Y,Y,Reported Spam
+147,KYC Reminder,Push Notification,0,N,N,Clicked Link
+148,Monthly Statement,WhatsApp,2,Y,Y,Contacted Support
+149,Credit Card Bill Reminder,Push Notification,1,N,Y,Contacted Support
+150,Low Balance Alert,WhatsApp,2,Y,Y,Viewed
+151,Beneficiary Added Alert,WhatsApp,1,N,Y,Viewed
+152,KYC Reminder,SMS,1,N,Y,Contacted Support
+153,Transaction OTP,Email,2,Y,Y,Clicked Link
+154,Reward Points Update,Push Notification,0,N,N,Viewed
+155,Beneficiary Added Alert,Push Notification,0,Y,N,Contacted Support
+156,Reward Points Update,SMS,1,N,Y,Ignored
+157,Reward Points Update,SMS,0,N,N,Viewed
+158,Credit Card Bill Reminder,WhatsApp,0,Y,N,Ignored
+159,Payment Confirmation,Email,0,N,N,Reported Spam
+160,Payment Confirmation,Email,0,Y,N,Contacted Support
+161,Transaction OTP,SMS,0,N,N,Reported Spam
+162,Payment Confirmation,Email,0,Y,N,Reported Spam
+163,Fraud Alert,SMS,0,N,N,Ignored
+164,Login OTP,Push Notification,2,Y,Y,Reported Spam
+165,Login OTP,Push Notification,2,Y,Y,Clicked Link
+166,Reward Points Update,WhatsApp,0,Y,N,Clicked Link
+167,Transaction OTP,Push Notification,2,Y,Y,Viewed
+168,Fraud Alert,SMS,0,Y,N,Ignored
+169,Low Balance Alert,Email,2,Y,Y,Reported Spam
+170,Fraud Alert,Push Notification,2,Y,Y,Clicked Link
+171,Monthly Statement,Email,1,N,Y,Ignored
+172,KYC Reminder,Push Notification,0,Y,N,Viewed
+173,Monthly Statement,WhatsApp,2,Y,Y,Contacted Support
+174,Credit Card Bill Reminder,Email,0,N,N,Contacted Support
+175,Monthly Statement,SMS,0,Y,N,Contacted Support
+176,Transaction OTP,WhatsApp,1,N,Y,Clicked Link
+177,Low Balance Alert,SMS,0,N,N,Viewed
+178,Transaction OTP,Email,0,N,N,Viewed
+179,Payment Confirmation,SMS,1,N,Y,Viewed
+180,Payment Confirmation,Email,0,N,N,Ignored
+181,Transaction OTP,SMS,0,Y,N,Viewed
+182,Monthly Statement,SMS,2,Y,Y,Viewed
+183,Reward Points Update,Email,0,Y,N,Viewed
+184,Credit Card Bill Reminder,SMS,0,N,N,Viewed
+185,Credit Card Bill Reminder,SMS,0,Y,N,Ignored
+186,Fraud Alert,Email,0,Y,N,Reported Spam
+187,Reward Points Update,Email,0,Y,N,Clicked Link
+188,Transaction OTP,WhatsApp,0,Y,N,Ignored
+189,Beneficiary Added Alert,WhatsApp,0,N,N,Reported Spam
+190,Reward Points Update,Push Notification,2,Y,Y,Clicked Link
+191,Fraud Alert,SMS,2,Y,Y,Reported Spam
+192,Monthly Statement,Email,2,Y,Y,Reported Spam
+193,Beneficiary Added Alert,WhatsApp,1,N,Y,Viewed
+194,Reward Points Update,Email,1,N,Y,Clicked Link
+195,Monthly Statement,Email,2,Y,Y,Clicked Link
+196,Fraud Alert,Push Notification,1,N,Y,Reported Spam
+197,Beneficiary Added Alert,Push Notification,2,Y,Y,Contacted Support
+198,Credit Card Bill Reminder,SMS,0,Y,N,Clicked Link
+199,Transaction OTP,Email,0,Y,N,Contacted Support
+200,Transaction OTP,Push Notification,0,N,N,Clicked Link
+201,Payment Confirmation,Email,2,Y,Y,Clicked Link
+202,Transaction OTP,Push Notification,1,N,Y,Contacted Support
+203,Fraud Alert,WhatsApp,1,N,Y,Clicked Link
+204,Reward Points Update,SMS,0,N,N,Clicked Link
+205,Beneficiary Added Alert,Push Notification,0,N,N,Viewed
+206,Beneficiary Added Alert,SMS,0,N,N,Viewed
+207,Transaction OTP,WhatsApp,2,Y,Y,Viewed
+208,Monthly Statement,WhatsApp,1,N,Y,Clicked Link
+209,Fraud Alert,WhatsApp,1,N,Y,Reported Spam
+210,Transaction OTP,SMS,0,Y,N,Viewed
+211,Low Balance Alert,WhatsApp,0,Y,N,Contacted Support
+212,Login OTP,SMS,0,N,N,Ignored
+213,KYC Reminder,Email,1,N,Y,Ignored
+214,Reward Points Update,WhatsApp,1,N,Y,Reported Spam
+215,Beneficiary Added Alert,SMS,0,N,N,Ignored
+216,Payment Confirmation,WhatsApp,0,N,N,Clicked Link
+217,Payment Confirmation,Push Notification,0,Y,N,Clicked Link
+218,Low Balance Alert,SMS,2,Y,Y,Reported Spam
+219,Reward Points Update,Push Notification,0,N,N,Viewed
+220,Low Balance Alert,Email,1,N,Y,Viewed
+221,Low Balance Alert,SMS,0,N,N,Ignored
+222,KYC Reminder,SMS,1,N,Y,Viewed
+223,Fraud Alert,WhatsApp,2,Y,Y,Reported Spam
+224,Fraud Alert,Push Notification,2,Y,Y,Reported Spam
+225,Transaction OTP,Push Notification,0,Y,N,Clicked Link
+226,Transaction OTP,Push Notification,0,N,N,Contacted Support
+227,Reward Points Update,Push Notification,1,N,Y,Ignored
+228,Credit Card Bill Reminder,Push Notification,2,Y,Y,Clicked Link
+229,Reward Points Update,Push Notification,0,Y,N,Contacted Support
+230,Monthly Statement,Email,1,N,Y,Reported Spam
+231,Credit Card Bill Reminder,Push Notification,1,N,Y,Reported Spam
+232,Beneficiary Added Alert,SMS,2,Y,Y,Clicked Link
+233,Fraud Alert,Email,0,Y,N,Clicked Link
+234,Fraud Alert,WhatsApp,0,N,N,Reported Spam
+235,Credit Card Bill Reminder,SMS,0,N,N,Viewed
+236,Monthly Statement,SMS,1,N,Y,Ignored
+237,Payment Confirmation,Email,0,Y,N,Reported Spam
+238,Transaction OTP,WhatsApp,0,N,N,Contacted Support
+239,Credit Card Bill Reminder,WhatsApp,1,N,Y,Clicked Link
+240,Monthly Statement,SMS,1,N,Y,Contacted Support
+241,Fraud Alert,WhatsApp,1,N,Y,Reported Spam
+242,KYC Reminder,SMS,1,N,Y,Clicked Link
+243,Payment Confirmation,SMS,1,N,Y,Ignored
+244,Payment Confirmation,WhatsApp,2,Y,Y,Viewed
+245,Low Balance Alert,WhatsApp,1,N,Y,Clicked Link
+246,Fraud Alert,WhatsApp,2,Y,Y,Clicked Link
+247,Login OTP,SMS,2,Y,Y,Reported Spam
+248,Fraud Alert,WhatsApp,1,N,Y,Contacted Support
+249,Monthly Statement,Push Notification,0,Y,N,Ignored
+250,Payment Confirmation,SMS,2,Y,Y,Reported Spam
+251,Credit Card Bill Reminder,SMS,1,N,Y,Clicked Link
+252,Reward Points Update,Email,0,N,N,Ignored
+253,Monthly Statement,WhatsApp,1,N,Y,Reported Spam
+254,Low Balance Alert,Email,1,N,Y,Ignored
+255,KYC Reminder,Email,2,Y,Y,Reported Spam
+256,Payment Confirmation,SMS,0,N,N,Ignored
+257,Low Balance Alert,Email,0,Y,N,Viewed
+258,KYC Reminder,Email,0,Y,N,Ignored
+259,Monthly Statement,Email,1,N,Y,Viewed
+260,Login OTP,WhatsApp,2,Y,Y,Reported Spam
+261,Beneficiary Added Alert,SMS,1,N,Y,Contacted Support
+262,KYC Reminder,WhatsApp,1,N,Y,Clicked Link
+263,Monthly Statement,Email,2,Y,Y,Ignored
+264,Beneficiary Added Alert,Email,0,N,N,Ignored
+265,Low Balance Alert,WhatsApp,0,N,N,Ignored
+266,Credit Card Bill Reminder,WhatsApp,0,Y,N,Ignored
+267,Low Balance Alert,SMS,0,N,N,Reported Spam
+268,Credit Card Bill Reminder,SMS,2,Y,Y,Viewed
+269,Transaction OTP,Push Notification,0,Y,N,Contacted Support
+270,Reward Points Update,WhatsApp,1,N,Y,Contacted Support
+271,Low Balance Alert,WhatsApp,0,N,N,Viewed
+272,Monthly Statement,SMS,0,Y,N,Reported Spam
+273,Credit Card Bill Reminder,Push Notification,1,N,Y,Viewed
+274,Payment Confirmation,SMS,1,N,Y,Contacted Support
+275,Credit Card Bill Reminder,WhatsApp,0,Y,N,Ignored
+276,Transaction OTP,SMS,2,Y,Y,Viewed
+277,Fraud Alert,Email,0,Y,N,Viewed
+278,Transaction OTP,WhatsApp,1,N,Y,Reported Spam
+279,Login OTP,SMS,2,Y,Y,Contacted Support
+280,KYC Reminder,Email,0,Y,N,Contacted Support
+281,Low Balance Alert,Push Notification,1,N,Y,Clicked Link
+282,Transaction OTP,WhatsApp,0,Y,N,Viewed
+283,Monthly Statement,SMS,1,N,Y,Clicked Link
+284,Beneficiary Added Alert,Email,0,N,N,Contacted Support
+285,Login OTP,WhatsApp,1,N,Y,Clicked Link
+286,Beneficiary Added Alert,Push Notification,0,N,N,Clicked Link
+287,Monthly Statement,Push Notification,1,N,Y,Clicked Link
+288,Low Balance Alert,Push Notification,2,Y,Y,Ignored
+289,Credit Card Bill Reminder,Push Notification,1,N,Y,Viewed
+290,Payment Confirmation,Email,0,N,N,Viewed
+291,Payment Confirmation,Push Notification,1,N,Y,Viewed
+292,KYC Reminder,Email,2,Y,Y,Viewed
+293,Credit Card Bill Reminder,Push Notification,2,Y,Y,Ignored
+294,Monthly Statement,Push Notification,2,Y,Y,Clicked Link
+295,Transaction OTP,Email,0,N,N,Ignored
+296,Credit Card Bill Reminder,Push Notification,0,N,N,Clicked Link
+297,Low Balance Alert,Email,1,N,Y,Viewed
+298,Reward Points Update,Email,1,N,Y,Viewed
+299,Reward Points Update,Email,0,N,N,Viewed
+300,Monthly Statement,WhatsApp,0,N,N,Clicked Link
+301,Fraud Alert,WhatsApp,0,Y,N,Clicked Link
+302,Credit Card Bill Reminder,Email,0,N,N,Contacted Support
+303,Low Balance Alert,WhatsApp,1,N,Y,Ignored
+304,Low Balance Alert,SMS,2,Y,Y,Contacted Support
+305,Low Balance Alert,Email,1,N,Y,Reported Spam
+306,Payment Confirmation,WhatsApp,0,N,N,Reported Spam
+307,Credit Card Bill Reminder,Email,1,N,Y,Viewed
+308,Fraud Alert,SMS,0,N,N,Viewed
+309,Monthly Statement,Push Notification,0,N,N,Ignored
+310,Beneficiary Added Alert,WhatsApp,0,N,N,Contacted Support
+311,KYC Reminder,SMS,2,Y,Y,Contacted Support
+312,Beneficiary Added Alert,SMS,0,N,N,Clicked Link
+313,Login OTP,SMS,1,N,Y,Contacted Support
+314,Monthly Statement,WhatsApp,0,N,N,Ignored
+315,Low Balance Alert,Email,0,Y,N,Clicked Link
+316,KYC Reminder,Email,2,Y,Y,Viewed
+317,Transaction OTP,WhatsApp,1,N,Y,Contacted Support
+318,Beneficiary Added Alert,Email,1,N,Y,Reported Spam
+319,Beneficiary Added Alert,Push Notification,0,N,N,Reported Spam
+320,KYC Reminder,WhatsApp,0,N,N,Ignored
+321,Transaction OTP,Push Notification,2,Y,Y,Viewed
+322,Beneficiary Added Alert,Email,2,Y,Y,Contacted Support
+323,Fraud Alert,SMS,0,N,N,Reported Spam
+324,Transaction OTP,SMS,0,N,N,Contacted Support
+325,Credit Card Bill Reminder,Push Notification,0,N,N,Viewed
+326,Monthly Statement,WhatsApp,2,Y,Y,Clicked Link
+327,KYC Reminder,Push Notification,0,Y,N,Viewed
+328,Monthly Statement,WhatsApp,0,Y,N,Clicked Link
+329,Payment Confirmation,WhatsApp,1,N,Y,Reported Spam
+330,Payment Confirmation,WhatsApp,2,Y,Y,Reported Spam
+331,Monthly Statement,WhatsApp,0,N,N,Reported Spam
+332,Reward Points Update,Email,0,N,N,Reported Spam
+333,Fraud Alert,Push Notification,2,Y,Y,Clicked Link
+334,Reward Points Update,Push Notification,1,N,Y,Reported Spam
+335,Credit Card Bill Reminder,WhatsApp,1,N,Y,Contacted Support
+336,Low Balance Alert,Push Notification,0,N,N,Contacted Support
+337,Transaction OTP,WhatsApp,0,N,N,Contacted Support
+338,Credit Card Bill Reminder,WhatsApp,0,N,N,Clicked Link
+339,Monthly Statement,Push Notification,0,Y,N,Reported Spam
+340,Low Balance Alert,Push Notification,0,Y,N,Ignored
+341,Beneficiary Added Alert,Email,0,N,N,Viewed
+342,Credit Card Bill Reminder,SMS,2,Y,Y,Ignored
+343,Credit Card Bill Reminder,SMS,0,Y,N,Viewed
+344,Login OTP,Email,0,N,N,Contacted Support
+345,Monthly Statement,WhatsApp,1,N,Y,Viewed
+346,Credit Card Bill Reminder,SMS,0,Y,N,Clicked Link
+347,KYC Reminder,Email,0,N,N,Ignored
+348,Low Balance Alert,Email,2,Y,Y,Clicked Link
+349,Beneficiary Added Alert,WhatsApp,0,N,N,Viewed
+350,Reward Points Update,Email,2,Y,Y,Contacted Support
+351,Credit Card Bill Reminder,WhatsApp,1,N,Y,Viewed
+352,Login OTP,Email,0,N,N,Ignored
+353,Payment Confirmation,Email,2,Y,Y,Viewed
+354,Reward Points Update,Email,2,Y,Y,Reported Spam
+355,Transaction OTP,SMS,0,N,N,Contacted Support
+356,Reward Points Update,WhatsApp,0,N,N,Viewed
+357,Reward Points Update,SMS,0,Y,N,Ignored
+358,Monthly Statement,Email,2,Y,Y,Clicked Link
+359,Fraud Alert,Email,0,N,N,Contacted Support
+360,Transaction OTP,SMS,2,Y,Y,Reported Spam
+361,Login OTP,SMS,0,Y,N,Clicked Link
+362,Login OTP,SMS,2,Y,Y,Clicked Link
+363,Monthly Statement,Push Notification,2,Y,Y,Ignored
+364,Payment Confirmation,SMS,2,Y,Y,Contacted Support
+365,Reward Points Update,WhatsApp,0,N,N,Ignored
+366,Transaction OTP,WhatsApp,1,N,Y,Clicked Link
+367,KYC Reminder,WhatsApp,2,Y,Y,Viewed
+368,Beneficiary Added Alert,Push Notification,2,Y,Y,Ignored
+369,KYC Reminder,Email,0,N,N,Contacted Support
+370,Monthly Statement,Email,2,Y,Y,Viewed
+371,KYC Reminder,WhatsApp,2,Y,Y,Clicked Link
+372,Payment Confirmation,WhatsApp,1,N,Y,Ignored
+373,Credit Card Bill Reminder,Push Notification,1,N,Y,Reported Spam
+374,Low Balance Alert,Push Notification,2,Y,Y,Clicked Link
+375,Reward Points Update,SMS,2,Y,Y,Clicked Link
+376,Fraud Alert,Email,2,Y,Y,Reported Spam
+377,Credit Card Bill Reminder,SMS,2,Y,Y,Ignored
+378,Fraud Alert,WhatsApp,0,Y,N,Ignored
+379,Login OTP,Email,0,N,N,Clicked Link
+380,Monthly Statement,Email,2,Y,Y,Ignored
+381,Beneficiary Added Alert,Email,0,N,N,Ignored
+382,Fraud Alert,SMS,0,Y,N,Reported Spam
+383,Fraud Alert,SMS,0,Y,N,Reported Spam
+384,Low Balance Alert,Email,0,N,N,Ignored
+385,Credit Card Bill Reminder,SMS,0,Y,N,Contacted Support
+386,Login OTP,WhatsApp,1,N,Y,Ignored
+387,Login OTP,SMS,1,N,Y,Clicked Link
+388,Low Balance Alert,SMS,1,N,Y,Ignored
+389,Beneficiary Added Alert,Push Notification,2,Y,Y,Reported Spam
+390,Beneficiary Added Alert,Push Notification,0,Y,N,Viewed
+391,Fraud Alert,WhatsApp,2,Y,Y,Ignored
+392,Fraud Alert,Email,1,N,Y,Viewed
+393,Credit Card Bill Reminder,SMS,0,Y,N,Reported Spam
+394,Payment Confirmation,Push Notification,2,Y,Y,Reported Spam
+395,Transaction OTP,SMS,1,N,Y,Contacted Support
+396,Beneficiary Added Alert,WhatsApp,0,N,N,Ignored
+397,Low Balance Alert,SMS,0,Y,N,Contacted Support
+398,Login OTP,WhatsApp,1,N,Y,Reported Spam
+399,Beneficiary Added Alert,SMS,0,N,N,Viewed
+400,Payment Confirmation,SMS,1,N,Y,Ignored
+401,Fraud Alert,SMS,2,Y,Y,Ignored
+402,Login OTP,WhatsApp,1,N,Y,Contacted Support
+403,Transaction OTP,Email,0,N,N,Ignored
+404,Low Balance Alert,WhatsApp,2,Y,Y,Clicked Link
+405,KYC Reminder,SMS,0,N,N,Reported Spam
+406,KYC Reminder,WhatsApp,0,Y,N,Contacted Support
+407,Transaction OTP,SMS,0,N,N,Viewed
+408,Payment Confirmation,SMS,0,Y,N,Ignored
+409,Payment Confirmation,WhatsApp,2,Y,Y,Contacted Support
+410,Login OTP,SMS,1,N,Y,Contacted Support
+411,Transaction OTP,Push Notification,2,Y,Y,Clicked Link
+412,Payment Confirmation,WhatsApp,0,N,N,Clicked Link
+413,KYC Reminder,SMS,2,Y,Y,Viewed
+414,Monthly Statement,Email,2,Y,Y,Reported Spam
+415,Beneficiary Added Alert,Push Notification,2,Y,Y,Reported Spam
+416,Beneficiary Added Alert,WhatsApp,1,N,Y,Ignored
+417,KYC Reminder,SMS,0,Y,N,Ignored
+418,Credit Card Bill Reminder,Email,2,Y,Y,Ignored
+419,Login OTP,Email,0,Y,N,Clicked Link
+420,Credit Card Bill Reminder,Push Notification,1,N,Y,Viewed
+421,KYC Reminder,Email,0,N,N,Contacted Support
+422,Transaction OTP,WhatsApp,0,Y,N,Ignored
+423,Monthly Statement,Push Notification,0,N,N,Viewed
+424,Fraud Alert,Push Notification,0,Y,N,Contacted Support
+425,Fraud Alert,Push Notification,1,N,Y,Viewed
+426,Fraud Alert,WhatsApp,1,N,Y,Viewed
+427,Fraud Alert,Email,0,N,N,Reported Spam
+428,Login OTP,Push Notification,0,Y,N,Contacted Support
+429,Fraud Alert,Push Notification,0,N,N,Ignored
+430,Transaction OTP,Push Notification,1,N,Y,Ignored
+431,Login OTP,SMS,0,N,N,Ignored
+432,Reward Points Update,Push Notification,0,Y,N,Contacted Support
+433,Fraud Alert,WhatsApp,0,N,N,Viewed
+434,Fraud Alert,Email,0,Y,N,Viewed
+435,Credit Card Bill Reminder,Push Notification,0,Y,N,Reported Spam
+436,Low Balance Alert,Email,0,N,N,Reported Spam
+437,Payment Confirmation,WhatsApp,2,Y,Y,Reported Spam
+438,Low Balance Alert,Email,0,N,N,Ignored
+439,Credit Card Bill Reminder,SMS,0,Y,N,Reported Spam
+440,Login OTP,SMS,0,Y,N,Contacted Support
+441,Beneficiary Added Alert,WhatsApp,1,N,Y,Ignored
+442,Payment Confirmation,Email,0,N,N,Reported Spam
+443,KYC Reminder,Push Notification,2,Y,Y,Viewed
+444,Payment Confirmation,WhatsApp,0,N,N,Ignored
+445,Login OTP,Email,0,N,N,Clicked Link
+446,Monthly Statement,SMS,1,N,Y,Viewed
+447,Login OTP,Email,0,Y,N,Viewed
+448,KYC Reminder,Push Notification,2,Y,Y,Reported Spam
+449,Low Balance Alert,WhatsApp,0,Y,N,Reported Spam
+450,Transaction OTP,Push Notification,0,N,N,Clicked Link
+451,Login OTP,Push Notification,1,N,Y,Reported Spam
+452,Fraud Alert,WhatsApp,1,N,Y,Clicked Link
+453,Beneficiary Added Alert,Push Notification,1,N,Y,Contacted Support
+454,Beneficiary Added Alert,Email,1,N,Y,Ignored
+455,Beneficiary Added Alert,SMS,2,Y,Y,Viewed
+456,Fraud Alert,Push Notification,0,N,N,Viewed
+457,Beneficiary Added Alert,Push Notification,2,Y,Y,Viewed
+458,Beneficiary Added Alert,WhatsApp,2,Y,Y,Reported Spam
+459,Login OTP,WhatsApp,0,Y,N,Reported Spam
+460,Payment Confirmation,SMS,0,Y,N,Ignored
+461,KYC Reminder,SMS,0,Y,N,Ignored
+462,Reward Points Update,Push Notification,2,Y,Y,Reported Spam
+463,Credit Card Bill Reminder,Email,1,N,Y,Contacted Support
+464,Reward Points Update,Push Notification,0,Y,N,Reported Spam
+465,Reward Points Update,Email,0,N,N,Contacted Support
+466,Fraud Alert,SMS,2,Y,Y,Ignored
+467,Fraud Alert,SMS,0,N,N,Viewed
+468,Low Balance Alert,SMS,0,N,N,Ignored
+469,KYC Reminder,WhatsApp,1,N,Y,Contacted Support
+470,Reward Points Update,WhatsApp,0,N,N,Viewed
+471,Fraud Alert,WhatsApp,1,N,Y,Viewed
+472,Login OTP,SMS,1,N,Y,Reported Spam
+473,Login OTP,SMS,1,N,Y,Clicked Link
+474,Credit Card Bill Reminder,WhatsApp,2,Y,Y,Clicked Link
+475,Reward Points Update,WhatsApp,0,Y,N,Reported Spam
+476,Payment Confirmation,SMS,2,Y,Y,Contacted Support
+477,Credit Card Bill Reminder,WhatsApp,1,N,Y,Viewed
+478,Monthly Statement,Email,2,Y,Y,Clicked Link
+479,Transaction OTP,Push Notification,0,N,N,Viewed
+480,Login OTP,SMS,0,Y,N,Contacted Support
+481,KYC Reminder,SMS,1,N,Y,Ignored
+482,Transaction OTP,SMS,1,N,Y,Ignored
+483,Monthly Statement,Email,0,Y,N,Ignored
+484,Beneficiary Added Alert,SMS,0,N,N,Contacted Support
+485,Monthly Statement,WhatsApp,2,Y,Y,Contacted Support
+486,Fraud Alert,Email,0,N,N,Viewed
+487,Transaction OTP,SMS,0,N,N,Reported Spam
+488,Reward Points Update,Push Notification,2,Y,Y,Ignored
+489,Beneficiary Added Alert,SMS,1,N,Y,Clicked Link
+490,Monthly Statement,SMS,0,N,N,Clicked Link
+491,Reward Points Update,WhatsApp,0,Y,N,Contacted Support
+492,Beneficiary Added Alert,Email,0,N,N,Reported Spam
+493,Credit Card Bill Reminder,Email,0,Y,N,Viewed
+494,Beneficiary Added Alert,Push Notification,0,Y,N,Ignored
+495,Reward Points Update,WhatsApp,0,Y,N,Ignored
+496,Payment Confirmation,Email,1,N,Y,Contacted Support
+497,KYC Reminder,WhatsApp,2,Y,Y,Reported Spam
+498,Credit Card Bill Reminder,Email,1,N,Y,Viewed
+499,Reward Points Update,WhatsApp,0,N,N,Viewed
+500,Beneficiary Added Alert,Email,1,N,Y,Clicked Link
+501,Beneficiary Added Alert,Email,2,Y,Y,Viewed
+502,Credit Card Bill Reminder,SMS,0,Y,N,Clicked Link
+503,Payment Confirmation,SMS,0,N,N,Clicked Link
+504,Fraud Alert,Email,0,N,N,Reported Spam
+505,Fraud Alert,Email,2,Y,Y,Reported Spam
+506,Low Balance Alert,Email,2,Y,Y,Reported Spam
+507,KYC Reminder,Email,1,N,Y,Ignored
+508,Monthly Statement,SMS,0,N,N,Contacted Support
+509,Beneficiary Added Alert,Push Notification,0,N,N,Reported Spam
+510,Transaction OTP,Push Notification,1,N,Y,Ignored
+511,Login OTP,WhatsApp,0,N,N,Ignored
+512,Low Balance Alert,WhatsApp,0,Y,N,Clicked Link
+513,Login OTP,SMS,2,Y,Y,Viewed
+514,KYC Reminder,Email,2,Y,Y,Reported Spam
+515,Credit Card Bill Reminder,WhatsApp,1,N,Y,Viewed
+516,Beneficiary Added Alert,Push Notification,0,N,N,Viewed
+517,Payment Confirmation,Push Notification,1,N,Y,Ignored
+518,Credit Card Bill Reminder,Email,1,N,Y,Contacted Support
+519,Reward Points Update,WhatsApp,1,N,Y,Contacted Support
+520,KYC Reminder,SMS,1,N,Y,Ignored
+521,Credit Card Bill Reminder,Email,1,N,Y,Clicked Link
+522,Fraud Alert,WhatsApp,2,Y,Y,Contacted Support
+523,Login OTP,Push Notification,0,N,N,Reported Spam
+524,Monthly Statement,WhatsApp,0,N,N,Reported Spam
+525,Low Balance Alert,WhatsApp,1,N,Y,Contacted Support
+526,Payment Confirmation,Push Notification,0,Y,N,Ignored
+527,Credit Card Bill Reminder,WhatsApp,0,Y,N,Ignored
+528,Fraud Alert,Email,0,Y,N,Clicked Link
+529,Transaction OTP,Push Notification,2,Y,Y,Ignored
+530,Fraud Alert,Push Notification,1,N,Y,Viewed
+531,Fraud Alert,Email,0,Y,N,Reported Spam
+532,Transaction OTP,WhatsApp,0,N,N,Reported Spam
+533,Credit Card Bill Reminder,SMS,0,Y,N,Clicked Link
+534,Payment Confirmation,WhatsApp,2,Y,Y,Viewed
+535,Reward Points Update,WhatsApp,1,N,Y,Reported Spam
+536,Beneficiary Added Alert,SMS,2,Y,Y,Contacted Support
+537,Login OTP,Push Notification,2,Y,Y,Viewed
+538,Low Balance Alert,WhatsApp,0,N,N,Clicked Link
+539,KYC Reminder,WhatsApp,0,N,N,Ignored
+540,Payment Confirmation,WhatsApp,0,Y,N,Viewed
+541,Transaction OTP,Email,0,Y,N,Reported Spam
+542,Low Balance Alert,SMS,0,N,N,Contacted Support
+543,Reward Points Update,SMS,1,N,Y,Ignored
+544,Monthly Statement,SMS,0,N,N,Contacted Support
+545,Reward Points Update,Push Notification,1,N,Y,Clicked Link
+546,KYC Reminder,Push Notification,2,Y,Y,Contacted Support
+547,Fraud Alert,Email,0,Y,N,Reported Spam
+548,Login OTP,Email,1,N,Y,Viewed
+549,KYC Reminder,WhatsApp,1,N,Y,Reported Spam
+550,Payment Confirmation,Email,0,N,N,Reported Spam
+551,Monthly Statement,Email,1,N,Y,Viewed
+552,Reward Points Update,WhatsApp,1,N,Y,Contacted Support
+553,Credit Card Bill Reminder,Email,0,N,N,Reported Spam
+554,Fraud Alert,Push Notification,2,Y,Y,Viewed
+555,Credit Card Bill Reminder,WhatsApp,2,Y,Y,Reported Spam
+556,Reward Points Update,Email,1,N,Y,Contacted Support
+557,Payment Confirmation,SMS,2,Y,Y,Contacted Support
+558,Beneficiary Added Alert,WhatsApp,2,Y,Y,Reported Spam
+559,Payment Confirmation,WhatsApp,0,N,N,Ignored
+560,Credit Card Bill Reminder,Email,0,N,N,Clicked Link
+561,Low Balance Alert,WhatsApp,0,N,N,Reported Spam
+562,Payment Confirmation,Push Notification,2,Y,Y,Clicked Link
+563,Low Balance Alert,SMS,0,Y,N,Viewed
+564,KYC Reminder,SMS,0,N,N,Reported Spam
+565,Credit Card Bill Reminder,SMS,2,Y,Y,Reported Spam
+566,KYC Reminder,Email,0,N,N,Contacted Support
+567,Fraud Alert,SMS,2,Y,Y,Clicked Link
+568,Low Balance Alert,WhatsApp,2,Y,Y,Viewed
+569,Payment Confirmation,Push Notification,0,N,N,Reported Spam
+570,Transaction OTP,SMS,1,N,Y,Reported Spam
+571,KYC Reminder,Push Notification,0,N,N,Reported Spam
+572,Reward Points Update,Push Notification,1,N,Y,Viewed
+573,Fraud Alert,WhatsApp,0,Y,N,Viewed
+574,KYC Reminder,SMS,0,N,N,Contacted Support
+575,KYC Reminder,WhatsApp,0,N,N,Reported Spam
+576,KYC Reminder,SMS,0,N,N,Clicked Link
+577,Monthly Statement,SMS,1,N,Y,Viewed
+578,Monthly Statement,Email,2,Y,Y,Ignored
+579,Beneficiary Added Alert,Push Notification,0,N,N,Ignored
+580,Payment Confirmation,Email,1,N,Y,Reported Spam
+581,Login OTP,Push Notification,0,N,N,Ignored
+582,KYC Reminder,Email,1,N,Y,Clicked Link
+583,Reward Points Update,WhatsApp,0,Y,N,Contacted Support
+584,KYC Reminder,Push Notification,1,N,Y,Contacted Support
+585,Transaction OTP,Email,1,N,Y,Ignored
+586,Credit Card Bill Reminder,Email,2,Y,Y,Ignored
+587,Reward Points Update,Email,0,N,N,Contacted Support
+588,Reward Points Update,SMS,0,N,N,Clicked Link
+589,Transaction OTP,SMS,1,N,Y,Ignored
+590,Beneficiary Added Alert,Push Notification,0,N,N,Contacted Support
+591,Transaction OTP,WhatsApp,0,Y,N,Reported Spam
+592,Beneficiary Added Alert,Push Notification,0,N,N,Contacted Support
+593,Beneficiary Added Alert,Email,2,Y,Y,Viewed
+594,Credit Card Bill Reminder,WhatsApp,1,N,Y,Contacted Support
+595,Beneficiary Added Alert,WhatsApp,1,N,Y,Reported Spam
+596,Beneficiary Added Alert,Push Notification,1,N,Y,Ignored
+597,Credit Card Bill Reminder,WhatsApp,2,Y,Y,Reported Spam
+598,Login OTP,SMS,0,Y,N,Ignored
+599,Reward Points Update,Email,2,Y,Y,Clicked Link
+600,Low Balance Alert,SMS,1,N,Y,Viewed
+601,Monthly Statement,SMS,1,N,Y,Clicked Link
+602,Credit Card Bill Reminder,WhatsApp,1,N,Y,Viewed
+603,Transaction OTP,Push Notification,0,Y,N,Reported Spam
+604,Monthly Statement,Email,2,Y,Y,Viewed
+605,Login OTP,Email,0,Y,N,Ignored
+606,Credit Card Bill Reminder,Email,1,N,Y,Viewed
+607,KYC Reminder,Push Notification,1,N,Y,Contacted Support
+608,Reward Points Update,WhatsApp,2,Y,Y,Viewed
+609,Login OTP,Email,0,Y,N,Reported Spam
+610,KYC Reminder,SMS,0,Y,N,Ignored
+611,Fraud Alert,Push Notification,0,N,N,Contacted Support
+612,Fraud Alert,SMS,2,Y,Y,Ignored
+613,KYC Reminder,SMS,1,N,Y,Ignored
+614,Login OTP,WhatsApp,0,N,N,Clicked Link
+615,Monthly Statement,Push Notification,2,Y,Y,Reported Spam
+616,Payment Confirmation,WhatsApp,0,N,N,Reported Spam
+617,Login OTP,WhatsApp,1,N,Y,Viewed
+618,Beneficiary Added Alert,Email,0,N,N,Reported Spam
+619,Fraud Alert,Push Notification,0,N,N,Viewed
+620,Fraud Alert,Email,1,N,Y,Viewed
+621,KYC Reminder,Push Notification,1,N,Y,Contacted Support
+622,Transaction OTP,SMS,2,Y,Y,Ignored
+623,Fraud Alert,Email,0,Y,N,Ignored
+624,Transaction OTP,WhatsApp,0,Y,N,Clicked Link
+625,Monthly Statement,Email,0,N,N,Reported Spam
+626,Payment Confirmation,Push Notification,2,Y,Y,Clicked Link
+627,Payment Confirmation,WhatsApp,0,N,N,Reported Spam
+628,Beneficiary Added Alert,Email,1,N,Y,Viewed
+629,Payment Confirmation,Push Notification,2,Y,Y,Ignored
+630,Monthly Statement,Push Notification,2,Y,Y,Reported Spam
+631,Transaction OTP,WhatsApp,0,Y,N,Reported Spam
+632,Reward Points Update,Email,2,Y,Y,Ignored
+633,KYC Reminder,Push Notification,2,Y,Y,Clicked Link
+634,Reward Points Update,Push Notification,1,N,Y,Contacted Support
+635,Login OTP,WhatsApp,2,Y,Y,Ignored
+636,Credit Card Bill Reminder,WhatsApp,2,Y,Y,Contacted Support
+637,KYC Reminder,WhatsApp,2,Y,Y,Viewed
+638,Transaction OTP,WhatsApp,0,N,N,Ignored
+639,Credit Card Bill Reminder,Email,0,N,N,Contacted Support
+640,Beneficiary Added Alert,Email,1,N,Y,Reported Spam
+641,KYC Reminder,WhatsApp,0,Y,N,Reported Spam
+642,KYC Reminder,Email,0,Y,N,Clicked Link
+643,Reward Points Update,WhatsApp,2,Y,Y,Clicked Link
+644,Transaction OTP,WhatsApp,1,N,Y,Viewed
+645,Beneficiary Added Alert,Email,2,Y,Y,Ignored
+646,Low Balance Alert,SMS,0,Y,N,Viewed
+647,Payment Confirmation,Push Notification,0,N,N,Clicked Link
+648,Beneficiary Added Alert,WhatsApp,2,Y,Y,Viewed
+649,Reward Points Update,Email,2,Y,Y,Ignored
+650,Credit Card Bill Reminder,SMS,2,Y,Y,Clicked Link
+651,Transaction OTP,WhatsApp,0,Y,N,Reported Spam
+652,Reward Points Update,Push Notification,2,Y,Y,Clicked Link
+653,KYC Reminder,Push Notification,0,N,N,Ignored
+654,Credit Card Bill Reminder,SMS,0,N,N,Reported Spam
+655,KYC Reminder,Push Notification,1,N,Y,Reported Spam
+656,Payment Confirmation,Push Notification,0,N,N,Reported Spam
+657,Login OTP,Email,0,Y,N,Contacted Support
+658,Reward Points Update,Email,0,N,N,Ignored
+659,Fraud Alert,Email,0,N,N,Viewed
+660,Monthly Statement,Email,1,N,Y,Contacted Support
+661,KYC Reminder,Push Notification,2,Y,Y,Contacted Support
+662,Monthly Statement,Email,1,N,Y,Clicked Link
+663,Beneficiary Added Alert,Email,1,N,Y,Clicked Link
+664,Login OTP,WhatsApp,2,Y,Y,Ignored
+665,Login OTP,WhatsApp,1,N,Y,Contacted Support
+666,Credit Card Bill Reminder,WhatsApp,1,N,Y,Reported Spam
+667,Reward Points Update,Push Notification,1,N,Y,Clicked Link
+668,KYC Reminder,Push Notification,1,N,Y,Reported Spam
+669,Low Balance Alert,Push Notification,2,Y,Y,Viewed
+670,KYC Reminder,SMS,2,Y,Y,Reported Spam
+671,Login OTP,Email,1,N,Y,Clicked Link
+672,Transaction OTP,Push Notification,0,N,N,Viewed
+673,Credit Card Bill Reminder,SMS,1,N,Y,Viewed
+674,Beneficiary Added Alert,Push Notification,1,N,Y,Ignored
+675,Transaction OTP,SMS,0,Y,N,Contacted Support
+676,Low Balance Alert,SMS,2,Y,Y,Reported Spam
+677,Payment Confirmation,SMS,0,N,N,Clicked Link
+678,Transaction OTP,SMS,1,N,Y,Clicked Link
+679,Monthly Statement,Push Notification,1,N,Y,Contacted Support
+680,Transaction OTP,Push Notification,0,N,N,Reported Spam
+681,Fraud Alert,WhatsApp,0,N,N,Contacted Support
+682,Reward Points Update,Push Notification,2,Y,Y,Viewed
+683,Credit Card Bill Reminder,Email,2,Y,Y,Reported Spam
+684,Beneficiary Added Alert,Email,0,N,N,Reported Spam
+685,Fraud Alert,Email,1,N,Y,Ignored
+686,Beneficiary Added Alert,Email,2,Y,Y,Ignored
+687,Credit Card Bill Reminder,SMS,2,Y,Y,Ignored
+688,Low Balance Alert,Push Notification,0,Y,N,Contacted Support
+689,KYC Reminder,WhatsApp,0,Y,N,Viewed
+690,Low Balance Alert,Email,2,Y,Y,Contacted Support
+691,Login OTP,Push Notification,2,Y,Y,Contacted Support
+692,Credit Card Bill Reminder,SMS,0,Y,N,Reported Spam
+693,Beneficiary Added Alert,Push Notification,2,Y,Y,Reported Spam
+694,KYC Reminder,WhatsApp,1,N,Y,Clicked Link
+695,Beneficiary Added Alert,SMS,0,Y,N,Reported Spam
+696,Fraud Alert,Email,0,N,N,Ignored
+697,Monthly Statement,Push Notification,0,Y,N,Viewed
+698,KYC Reminder,WhatsApp,0,N,N,Clicked Link
+699,Payment Confirmation,WhatsApp,2,Y,Y,Ignored
+700,Payment Confirmation,SMS,0,N,N,Reported Spam
+701,Fraud Alert,Push Notification,1,N,Y,Ignored
+702,Monthly Statement,WhatsApp,2,Y,Y,Viewed
+703,Low Balance Alert,SMS,0,N,N,Viewed
+704,Beneficiary Added Alert,SMS,2,Y,Y,Viewed
+705,Payment Confirmation,WhatsApp,2,Y,Y,Contacted Support
+706,Reward Points Update,SMS,0,N,N,Clicked Link
+707,KYC Reminder,SMS,0,Y,N,Viewed
+708,Monthly Statement,SMS,2,Y,Y,Clicked Link
+709,Fraud Alert,SMS,1,N,Y,Contacted Support
+710,Monthly Statement,SMS,1,N,Y,Contacted Support
+711,Beneficiary Added Alert,WhatsApp,1,N,Y,Viewed
+712,Low Balance Alert,SMS,0,N,N,Reported Spam
+713,Reward Points Update,Push Notification,2,Y,Y,Ignored
+714,Payment Confirmation,SMS,0,N,N,Contacted Support
+715,Credit Card Bill Reminder,SMS,1,N,Y,Clicked Link
+716,Fraud Alert,SMS,0,Y,N,Ignored
+717,Credit Card Bill Reminder,SMS,0,Y,N,Viewed
+718,Beneficiary Added Alert,SMS,1,N,Y,Viewed
+719,Login OTP,SMS,2,Y,Y,Ignored
+720,Transaction OTP,Email,0,Y,N,Clicked Link
+721,Reward Points Update,Push Notification,0,N,N,Viewed
+722,Reward Points Update,SMS,2,Y,Y,Contacted Support
+723,Fraud Alert,Push Notification,1,N,Y,Reported Spam
+724,Monthly Statement,Push Notification,2,Y,Y,Clicked Link
+725,Beneficiary Added Alert,SMS,2,Y,Y,Reported Spam
+726,Reward Points Update,Email,0,Y,N,Reported Spam
+727,Fraud Alert,Email,0,Y,N,Clicked Link
+728,KYC Reminder,Push Notification,2,Y,Y,Viewed
+729,Reward Points Update,Push Notification,0,Y,N,Ignored
+730,KYC Reminder,Email,0,N,N,Clicked Link
+731,Payment Confirmation,SMS,1,N,Y,Reported Spam
+732,KYC Reminder,Email,2,Y,Y,Clicked Link
+733,Low Balance Alert,SMS,2,Y,Y,Contacted Support
+734,Payment Confirmation,WhatsApp,2,Y,Y,Contacted Support
+735,KYC Reminder,Email,0,Y,N,Reported Spam
+736,Reward Points Update,WhatsApp,2,Y,Y,Ignored
+737,KYC Reminder,Email,0,N,N,Contacted Support
+738,Fraud Alert,SMS,1,N,Y,Viewed
+739,Reward Points Update,WhatsApp,2,Y,Y,Clicked Link
+740,Reward Points Update,SMS,1,N,Y,Viewed
+741,KYC Reminder,SMS,0,N,N,Ignored
+742,Transaction OTP,Push Notification,0,Y,N,Clicked Link
+743,Credit Card Bill Reminder,SMS,2,Y,Y,Viewed
+744,KYC Reminder,Email,2,Y,Y,Clicked Link
+745,Beneficiary Added Alert,WhatsApp,2,Y,Y,Viewed
+746,Login OTP,WhatsApp,1,N,Y,Ignored
+747,Low Balance Alert,SMS,0,N,N,Viewed
+748,Credit Card Bill Reminder,SMS,1,N,Y,Viewed
+749,Transaction OTP,Email,2,Y,Y,Contacted Support
+750,Login OTP,Email,1,N,Y,Reported Spam
+751,Low Balance Alert,Email,1,N,Y,Reported Spam
+752,Reward Points Update,SMS,1,N,Y,Ignored
+753,Payment Confirmation,WhatsApp,1,N,Y,Viewed
+754,Credit Card Bill Reminder,Email,1,N,Y,Contacted Support
+755,Fraud Alert,SMS,0,Y,N,Ignored
+756,Monthly Statement,Email,0,Y,N,Contacted Support
+757,Low Balance Alert,WhatsApp,1,N,Y,Clicked Link
+758,Reward Points Update,WhatsApp,0,Y,N,Viewed
+759,Login OTP,SMS,0,Y,N,Contacted Support
+760,Beneficiary Added Alert,SMS,0,Y,N,Viewed
+761,Login OTP,SMS,1,N,Y,Ignored
+762,Reward Points Update,SMS,0,Y,N,Ignored
+763,Fraud Alert,Push Notification,1,N,Y,Reported Spam
+764,Beneficiary Added Alert,Push Notification,2,Y,Y,Ignored
+765,Beneficiary Added Alert,Push Notification,0,N,N,Contacted Support
+766,Monthly Statement,WhatsApp,2,Y,Y,Ignored
+767,Low Balance Alert,SMS,2,Y,Y,Contacted Support
+768,Login OTP,Push Notification,1,N,Y,Viewed
+769,Credit Card Bill Reminder,Push Notification,0,Y,N,Viewed
+770,Monthly Statement,WhatsApp,1,N,Y,Viewed
+771,Low Balance Alert,WhatsApp,1,N,Y,Contacted Support
+772,Beneficiary Added Alert,Email,0,Y,N,Ignored
+773,Beneficiary Added Alert,WhatsApp,0,Y,N,Ignored
+774,Beneficiary Added Alert,WhatsApp,1,N,Y,Ignored
+775,Fraud Alert,Push Notification,0,N,N,Clicked Link
+776,Reward Points Update,WhatsApp,0,Y,N,Ignored
+777,Monthly Statement,WhatsApp,2,Y,Y,Reported Spam
+778,Low Balance Alert,Email,0,Y,N,Reported Spam
+779,KYC Reminder,Push Notification,0,Y,N,Ignored
+780,Transaction OTP,SMS,0,N,N,Ignored
+781,Fraud Alert,Email,0,N,N,Reported Spam
+782,Low Balance Alert,WhatsApp,0,Y,N,Viewed
+783,Monthly Statement,SMS,1,N,Y,Viewed
+784,Low Balance Alert,WhatsApp,1,N,Y,Clicked Link
+785,KYC Reminder,Email,0,Y,N,Reported Spam
+786,Payment Confirmation,Push Notification,0,Y,N,Contacted Support
+787,Transaction OTP,SMS,0,Y,N,Viewed
+788,Beneficiary Added Alert,Email,2,Y,Y,Contacted Support
+789,Credit Card Bill Reminder,Push Notification,1,N,Y,Viewed
+790,Reward Points Update,Push Notification,1,N,Y,Clicked Link
+791,Fraud Alert,SMS,2,Y,Y,Viewed
+792,Login OTP,Email,1,N,Y,Viewed
+793,Fraud Alert,WhatsApp,0,Y,N,Ignored
+794,Beneficiary Added Alert,WhatsApp,0,Y,N,Viewed
+795,Low Balance Alert,SMS,0,Y,N,Viewed
+796,Reward Points Update,Push Notification,2,Y,Y,Clicked Link
+797,Beneficiary Added Alert,Push Notification,1,N,Y,Ignored
+798,Payment Confirmation,Email,1,N,Y,Contacted Support
+799,Credit Card Bill Reminder,Email,1,N,Y,Contacted Support
+800,Beneficiary Added Alert,WhatsApp,0,N,N,Clicked Link
+801,Monthly Statement,SMS,0,Y,N,Reported Spam
+802,Beneficiary Added Alert,Email,0,Y,N,Clicked Link
+803,Login OTP,Email,2,Y,Y,Viewed
+804,Credit Card Bill Reminder,Email,0,Y,N,Viewed
+805,KYC Reminder,SMS,0,Y,N,Viewed
+806,Transaction OTP,Email,0,N,N,Clicked Link
+807,Fraud Alert,Email,0,Y,N,Clicked Link
+808,Login OTP,Push Notification,0,Y,N,Ignored
+809,Beneficiary Added Alert,Email,1,N,Y,Clicked Link
+810,Payment Confirmation,WhatsApp,0,Y,N,Reported Spam
+811,Reward Points Update,Email,0,Y,N,Viewed
+812,Monthly Statement,Email,0,Y,N,Viewed
+813,Credit Card Bill Reminder,SMS,0,N,N,Viewed
+814,Login OTP,SMS,0,N,N,Contacted Support
+815,Monthly Statement,Push Notification,0,Y,N,Ignored
+816,Credit Card Bill Reminder,SMS,1,N,Y,Contacted Support
+817,Transaction OTP,Push Notification,0,Y,N,Viewed
+818,Credit Card Bill Reminder,SMS,2,Y,Y,Ignored
+819,Low Balance Alert,Email,1,N,Y,Viewed
+820,Beneficiary Added Alert,Push Notification,1,N,Y,Reported Spam
+821,Payment Confirmation,Push Notification,1,N,Y,Viewed
+822,Fraud Alert,Push Notification,1,N,Y,Viewed
+823,Reward Points Update,WhatsApp,0,Y,N,Ignored
+824,Transaction OTP,WhatsApp,2,Y,Y,Contacted Support
+825,Fraud Alert,SMS,0,Y,N,Ignored
+826,KYC Reminder,Email,0,N,N,Clicked Link
+827,Monthly Statement,Email,0,Y,N,Contacted Support
+828,Monthly Statement,WhatsApp,2,Y,Y,Viewed
+829,Payment Confirmation,WhatsApp,0,Y,N,Clicked Link
+830,KYC Reminder,SMS,0,N,N,Ignored
+831,Fraud Alert,WhatsApp,1,N,Y,Viewed
+832,Monthly Statement,WhatsApp,2,Y,Y,Contacted Support
+833,Transaction OTP,WhatsApp,0,Y,N,Clicked Link
+834,Fraud Alert,Push Notification,0,Y,N,Reported Spam
+835,Login OTP,Push Notification,0,Y,N,Ignored
+836,Fraud Alert,SMS,0,N,N,Ignored
+837,Low Balance Alert,Email,0,Y,N,Clicked Link
+838,Low Balance Alert,WhatsApp,1,N,Y,Ignored
+839,Beneficiary Added Alert,Email,0,N,N,Viewed
+840,Beneficiary Added Alert,SMS,0,Y,N,Contacted Support
+841,Payment Confirmation,WhatsApp,0,Y,N,Reported Spam
+842,Login OTP,Email,2,Y,Y,Viewed
+843,Login OTP,WhatsApp,1,N,Y,Reported Spam
+844,Credit Card Bill Reminder,Push Notification,0,N,N,Ignored
+845,Fraud Alert,SMS,2,Y,Y,Reported Spam
+846,Low Balance Alert,Push Notification,0,N,N,Contacted Support
+847,Monthly Statement,SMS,0,N,N,Viewed
+848,Fraud Alert,WhatsApp,2,Y,Y,Contacted Support
+849,Beneficiary Added Alert,WhatsApp,0,Y,N,Ignored
+850,Low Balance Alert,Push Notification,1,N,Y,Contacted Support
+851,Reward Points Update,SMS,1,N,Y,Viewed
+852,Low Balance Alert,Push Notification,2,Y,Y,Ignored
+853,KYC Reminder,WhatsApp,2,Y,Y,Reported Spam
+854,Reward Points Update,Push Notification,0,N,N,Clicked Link
+855,Reward Points Update,WhatsApp,0,N,N,Reported Spam
+856,KYC Reminder,Email,1,N,Y,Viewed
+857,Monthly Statement,WhatsApp,0,N,N,Ignored
+858,Reward Points Update,SMS,1,N,Y,Clicked Link
+859,Login OTP,Email,2,Y,Y,Reported Spam
+860,Login OTP,Push Notification,0,N,N,Clicked Link
+861,Monthly Statement,SMS,0,N,N,Contacted Support
+862,Fraud Alert,WhatsApp,0,Y,N,Ignored
+863,Login OTP,WhatsApp,0,N,N,Viewed
+864,Fraud Alert,Push Notification,0,Y,N,Contacted Support
+865,Beneficiary Added Alert,SMS,1,N,Y,Clicked Link
+866,Login OTP,WhatsApp,2,Y,Y,Clicked Link
+867,Low Balance Alert,SMS,0,N,N,Reported Spam
+868,Login OTP,SMS,1,N,Y,Contacted Support
+869,KYC Reminder,WhatsApp,1,N,Y,Clicked Link
+870,Monthly Statement,WhatsApp,0,Y,N,Viewed
+871,Low Balance Alert,Email,0,N,N,Clicked Link
+872,Payment Confirmation,WhatsApp,1,N,Y,Clicked Link
+873,Fraud Alert,WhatsApp,0,Y,N,Clicked Link
+874,Payment Confirmation,WhatsApp,2,Y,Y,Ignored
+875,Fraud Alert,Email,0,N,N,Ignored
+876,Transaction OTP,SMS,1,N,Y,Clicked Link
+877,Fraud Alert,Push Notification,0,Y,N,Contacted Support
+878,Monthly Statement,WhatsApp,1,N,Y,Reported Spam
+879,Reward Points Update,SMS,0,N,N,Ignored
+880,Monthly Statement,WhatsApp,2,Y,Y,Clicked Link
+881,KYC Reminder,Email,0,N,N,Clicked Link
+882,KYC Reminder,WhatsApp,2,Y,Y,Reported Spam
+883,KYC Reminder,Push Notification,1,N,Y,Viewed
+884,Beneficiary Added Alert,Push Notification,1,N,Y,Contacted Support
+885,Beneficiary Added Alert,SMS,0,Y,N,Clicked Link
+886,Transaction OTP,Push Notification,1,N,Y,Contacted Support
+887,Fraud Alert,WhatsApp,0,N,N,Clicked Link
+888,Payment Confirmation,Email,0,N,N,Viewed
+889,Reward Points Update,Push Notification,1,N,Y,Ignored
+890,KYC Reminder,WhatsApp,1,N,Y,Viewed
+891,Credit Card Bill Reminder,SMS,0,N,N,Ignored
+892,Payment Confirmation,WhatsApp,2,Y,Y,Ignored
+893,Login OTP,Push Notification,0,N,N,Clicked Link
+894,Low Balance Alert,SMS,2,Y,Y,Contacted Support
+895,Monthly Statement,WhatsApp,0,Y,N,Clicked Link
+896,Monthly Statement,WhatsApp,0,N,N,Contacted Support
+897,Payment Confirmation,WhatsApp,0,Y,N,Ignored
+898,Low Balance Alert,WhatsApp,0,Y,N,Clicked Link
+899,Reward Points Update,Push Notification,0,N,N,Reported Spam
+900,Fraud Alert,SMS,0,N,N,Contacted Support
+901,Beneficiary Added Alert,Push Notification,0,Y,N,Viewed
+902,Login OTP,WhatsApp,1,N,Y,Clicked Link
+903,Monthly Statement,Push Notification,0,Y,N,Contacted Support
+904,Login OTP,SMS,2,Y,Y,Ignored
+905,Reward Points Update,Push Notification,2,Y,Y,Clicked Link
+906,Transaction OTP,WhatsApp,2,Y,Y,Ignored
+907,KYC Reminder,SMS,1,N,Y,Viewed
+908,Payment Confirmation,SMS,0,Y,N,Contacted Support
+909,Low Balance Alert,WhatsApp,0,N,N,Contacted Support
+910,Beneficiary Added Alert,SMS,0,Y,N,Reported Spam
+911,KYC Reminder,WhatsApp,0,Y,N,Viewed
+912,Fraud Alert,WhatsApp,0,N,N,Ignored
+913,Beneficiary Added Alert,Push Notification,1,N,Y,Reported Spam
+914,KYC Reminder,WhatsApp,0,Y,N,Viewed
+915,Monthly Statement,SMS,0,N,N,Ignored
+916,Payment Confirmation,Push Notification,1,N,Y,Reported Spam
+917,Transaction OTP,WhatsApp,1,N,Y,Clicked Link
+918,Credit Card Bill Reminder,SMS,1,N,Y,Contacted Support
+919,Login OTP,Push Notification,1,N,Y,Clicked Link
+920,Reward Points Update,WhatsApp,1,N,Y,Reported Spam
+921,Monthly Statement,Email,0,Y,N,Ignored
+922,KYC Reminder,SMS,0,N,N,Clicked Link
+923,Transaction OTP,SMS,0,N,N,Clicked Link
+924,Beneficiary Added Alert,WhatsApp,0,N,N,Clicked Link
+925,Payment Confirmation,WhatsApp,1,N,Y,Clicked Link
+926,Login OTP,Push Notification,0,N,N,Viewed
+927,KYC Reminder,SMS,1,N,Y,Clicked Link
+928,Transaction OTP,SMS,2,Y,Y,Reported Spam
+929,Low Balance Alert,SMS,1,N,Y,Viewed
+930,Credit Card Bill Reminder,Push Notification,1,N,Y,Ignored
+931,KYC Reminder,Email,2,Y,Y,Clicked Link
+932,Low Balance Alert,Email,0,Y,N,Reported Spam
+933,Low Balance Alert,Push Notification,2,Y,Y,Contacted Support
+934,Low Balance Alert,Push Notification,2,Y,Y,Viewed
+935,Transaction OTP,WhatsApp,0,N,N,Viewed
+936,Low Balance Alert,Push Notification,2,Y,Y,Contacted Support
+937,Transaction OTP,WhatsApp,2,Y,Y,Ignored
+938,Transaction OTP,WhatsApp,0,Y,N,Contacted Support
+939,Credit Card Bill Reminder,WhatsApp,1,N,Y,Reported Spam
+940,Credit Card Bill Reminder,Email,1,N,Y,Reported Spam
+941,Monthly Statement,Email,1,N,Y,Reported Spam
+942,Credit Card Bill Reminder,Push Notification,0,N,N,Viewed
+943,Login OTP,Push Notification,0,Y,N,Viewed
+944,Credit Card Bill Reminder,SMS,2,Y,Y,Viewed
+945,KYC Reminder,WhatsApp,2,Y,Y,Clicked Link
+946,Monthly Statement,SMS,2,Y,Y,Reported Spam
+947,Low Balance Alert,Push Notification,0,N,N,Viewed
+948,Beneficiary Added Alert,Push Notification,0,Y,N,Contacted Support
+949,Monthly Statement,WhatsApp,0,Y,N,Viewed
+950,KYC Reminder,Push Notification,1,N,Y,Ignored
+951,Monthly Statement,WhatsApp,2,Y,Y,Viewed
+952,KYC Reminder,Push Notification,2,Y,Y,Ignored
+953,Login OTP,Email,0,Y,N,Contacted Support
+954,KYC Reminder,Email,0,Y,N,Reported Spam
+955,Fraud Alert,SMS,0,N,N,Viewed
+956,Monthly Statement,Push Notification,1,N,Y,Contacted Support
+957,Transaction OTP,SMS,0,Y,N,Ignored
+958,Payment Confirmation,Push Notification,2,Y,Y,Clicked Link
+959,KYC Reminder,SMS,0,Y,N,Ignored
+960,Payment Confirmation,Email,0,N,N,Reported Spam
+961,Reward Points Update,Email,2,Y,Y,Reported Spam
+962,Login OTP,Push Notification,2,Y,Y,Reported Spam
+963,Beneficiary Added Alert,Email,0,Y,N,Viewed
+964,Transaction OTP,Email,1,N,Y,Viewed
+965,Transaction OTP,Push Notification,2,Y,Y,Clicked Link
+966,KYC Reminder,Email,1,N,Y,Reported Spam
+967,Monthly Statement,Push Notification,1,N,Y,Clicked Link
+968,KYC Reminder,Email,2,Y,Y,Viewed
+969,Transaction OTP,Email,0,Y,N,Reported Spam
+970,Transaction OTP,Push Notification,1,N,Y,Contacted Support
+971,Payment Confirmation,Push Notification,1,N,Y,Reported Spam
+972,Credit Card Bill Reminder,WhatsApp,1,N,Y,Ignored
+973,Reward Points Update,Push Notification,0,N,N,Viewed
+974,Reward Points Update,WhatsApp,1,N,Y,Reported Spam
+975,Payment Confirmation,WhatsApp,0,Y,N,Clicked Link
+976,Low Balance Alert,SMS,0,Y,N,Reported Spam
+977,Monthly Statement,WhatsApp,1,N,Y,Contacted Support
+978,Beneficiary Added Alert,WhatsApp,2,Y,Y,Contacted Support
+979,Login OTP,WhatsApp,0,N,N,Reported Spam
+980,Monthly Statement,Email,1,N,Y,Viewed
+981,Fraud Alert,SMS,0,N,N,Ignored
+982,Monthly Statement,Push Notification,0,Y,N,Reported Spam
+983,Monthly Statement,Push Notification,0,Y,N,Reported Spam
+984,Monthly Statement,Push Notification,2,Y,Y,Viewed
+985,Login OTP,Email,0,Y,N,Contacted Support
+986,Transaction OTP,Push Notification,2,Y,Y,Clicked Link
+987,Payment Confirmation,SMS,0,N,N,Ignored
+988,Beneficiary Added Alert,Push Notification,0,N,N,Clicked Link
+989,Beneficiary Added Alert,Push Notification,1,N,Y,Contacted Support
+990,Reward Points Update,Email,1,N,Y,Reported Spam
+991,Credit Card Bill Reminder,SMS,1,N,Y,Viewed
+992,Beneficiary Added Alert,Email,0,Y,N,Contacted Support
+993,Low Balance Alert,Push Notification,0,N,N,Clicked Link
+994,Monthly Statement,SMS,0,N,N,Contacted Support
+995,KYC Reminder,WhatsApp,2,Y,Y,Reported Spam
+996,KYC Reminder,Email,1,N,Y,Clicked Link
+997,Fraud Alert,WhatsApp,0,Y,N,Contacted Support
+998,Transaction OTP,Push Notification,0,N,N,Ignored
+999,Monthly Statement,WhatsApp,1,N,Y,Clicked Link
+1000,Monthly Statement,WhatsApp,0,Y,N,Contacted Support
